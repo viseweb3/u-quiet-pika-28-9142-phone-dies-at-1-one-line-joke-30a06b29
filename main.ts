@@ -1,8 +1,10 @@
 // SPDX-License-Identifier: MIT
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// A one-line joke about a phone spending its last 1% of battery on the smallest possible reply.
-const entry = "My phone at 1% becomes a Victorian heroine: it spends its last breath sending 'k' to a text that deserved a paragraph.";
+// One line about the bargaining stage of a dying phone battery.
+const entry =
+  "At 1% I become a hostage negotiator with my own phone: 'Stay with me — the charger is two rooms away, and I believe in us.'";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
+console.log(entry);
